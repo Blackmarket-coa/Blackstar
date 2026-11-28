@@ -58,3 +58,10 @@ Reference the proper Coalition, drive, order and shipment IDs; do not copy priva
 Existing vending/micro-depot expansion is a separate later track. Current transport integration is not categorically deferred until vending stage three. Historical deployment/CI observations must be revalidated before release.
 
 This document changes no runtime API, flag, role, billing, deployment or carrier eligibility.
+
+## Forge technical workspace boundary (2026-11-27)
+
+The [Blackstar–Forge integration map](forge-integration.md) assigns advanced connector/deployment configuration, authorized host diagnostics, backup/recovery and technical template authoring to Forge. Existing eligibility, board/claim/bid/award/handoff/tracking actions and domain authority stay with Blackstar and the relevant native FBM operator panels.
+
+Expose a persistent Forge entry near Settings/Privacy and task-specific links only for supported tools, with selected authorized resource and a source-app return path. Preserve opt-in, delegated sessions, partner HMAC/replay/sequence rules, dark-by-default bridge state and non-custodial payment references. Technical setup does not publish customer/parcel data, grant dispatch authority or establish a live node by itself.
+
