@@ -1,3 +1,5 @@
+> **Forge integration planning (2026-11-27):** [Technical workspace map](api/docs/forge-integration.md) separates advanced setup/maintenance in Forge from normal transport operations and existing domain authority. This documentation adds no runtime deployment or bridge activation.
+
 
 
 ## What is Blackstar Federated Logistics Protocol (FLP)?
@@ -431,6 +433,7 @@ For more information about commercial licensing options, please contact us:
 ---
 
 **Copyright © 2026 Fleetbase Pte. Ltd.** All rights reserved.
+
 
 
 
