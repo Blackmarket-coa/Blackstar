@@ -31,3 +31,20 @@ The earlier [FBM Black Mask launch plan](https://github.com/Blackmarket-coa/free
 FBM owns commerce/billing/equipment and its existing inventory/agreements. Blackout Coalition owns the shared map/community coordination. Blackstar owns operator eligibility and physical transport state. Reuse authoritative records and versioned events rather than duplicating the backends.
 
 No runtime, flag, role, fee, dependency or deployment changes are made by this roadmap update.
+
+## Ecosystem business and organization gaps — November 28, 2026
+
+The [shared ten-gap register](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) records source-backed foundations, proposed scope and completion criteria. This section maps Blackstar's responsibilities; it does not claim the gaps are implemented or verified in production.
+
+**Primary ownership:** None of G01–G10; supporting logistics scope only.
+
+| Gap | Capability | Blackstar responsibility |
+| --- | --- | --- |
+| [G05](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g05) | Complete retail point of sale | Support: accept authorized delivery requests after FBM POS sales; reuse existing shipment/job/handoff contracts. |
+| [G07](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g07) | Country-specific business administration | Support: transport-specific localization, eligibility and operational constraints; business-country packs cannot independently activate a carrier. |
+| [G09](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g09) | Offline forms and field data collection | Support: receive authorized delivery/handoff evidence from fieldwork; no automatic live-location sharing. |
+| [G10](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g10) | Existing-software migration and external connectors | Support: own transport records and validate connector handoffs; Forge owns migration configuration and diagnostics. |
+
+Blackstar remains the logistics authority and does not take custody of funds. It has no primary ownership of these ten gaps. Preserve eligibility, voluntary claims/bids, and transport privacy boundaries.
+
+Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.
