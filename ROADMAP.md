@@ -48,3 +48,7 @@ The [shared ten-gap register](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) records s
 Blackstar remains the logistics authority and does not take custody of funds. It has no primary ownership of these ten gaps. Preserve eligibility, voluntary claims/bids, and transport privacy boundaries.
 
 Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.
+
+## Community problem pilots — November 29, 2026
+
+[Coliseum/FBM problem-pilot integration](api/docs/coliseum-problem-pilot-integration.md) connects eligible logistics, food access, shared equipment, local supply and resilience work to stable topics in the [192-topic FBM registry](https://github.com/Blackmarket-coa/free-black-market/blob/main/docs/FBM_PROBLEM_REGISTRY_AND_LONG_TERM_GOALS.md). Blackout retains debates/evidence; Blackstar retains eligible transport authority. No new modality, route availability or rollout is established.

@@ -453,3 +453,7 @@ These are planning and evaluation references. Feature implementation, dependency
 - [Blackstar responsibility map](ROADMAP.md#ecosystem-business-and-organization-gaps--november-28-2026) — supporting logistics responsibilities plus explicit cross-app boundaries.
 
 The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.
+
+## Community problem and Coliseum integration — November 29, 2026
+
+[Problem-pilot integration](api/docs/coliseum-problem-pilot-integration.md) maps eligible transport contributions to FBM's long-term registry and Blackout's debate/experiment record, with privacy, capacity and completion boundaries. Livestream or recorded promotion does not itself create a shipment.
